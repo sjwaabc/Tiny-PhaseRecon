@@ -1,0 +1,4 @@
+.git/
+.idea/
+cmake-build-debug-visual-studio/
+data/
